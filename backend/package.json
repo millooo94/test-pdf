@@ -1,0 +1,22 @@
+{
+  "name": "pdf-backend",
+  "version": "1.0.0",
+  "description": "Local PDF generator with Puppeteer",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "pdf",
+    "puppeteer",
+    "chromium"
+  ],
+  "author": "Camillo",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.0",
+    "puppeteer": "^22.0.0",
+    "cors": "^2.8.5"
+  }
+}
